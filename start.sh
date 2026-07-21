@@ -1,7 +1,7 @@
 #!/bin/bash
 
 function accessLogTools {
-    local _VERSION="0.2.2";
+    local _VERSION="0.2.3";
     local _SOURCEDIR=$(realpath $( dirname "${BASH_SOURCE[0]}" ));
     local _LOGFILEARG="";
 
@@ -22,11 +22,11 @@ function accessLogTools {
         esac
     done
 
-    # Auto-detect values
-    . "${_SOURCEDIR}/inc/detect.sh";
-
     # Load functions
     . "${_SOURCEDIR}/inc/functions.sh";
+
+    # Auto-detect values
+    . "${_SOURCEDIR}/inc/detect.sh";
 
     # Basic checks
     . "${_SOURCEDIR}/inc/checks.sh";
